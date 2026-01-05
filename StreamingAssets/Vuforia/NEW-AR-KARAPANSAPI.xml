@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="markerusahagayasamacopy" size="2.000000 2.500000" />
+    <ImageTarget name="markerusahagayabedacopy" size="2.000000 2.500000" />
+    <ImageTarget name="markerkinetikvsamacopy" size="2.000000 2.500000" />
+    <ImageTarget name="markerkinetikvbedacopy" size="2.000000 2.500000" />
+  </Tracking>
+</QCARConfig>
